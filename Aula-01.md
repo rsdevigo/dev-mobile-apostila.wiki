@@ -1,5 +1,11 @@
 [nodejsprompt]: nodejsprompt.png
 [instalandogatsbysurge]: instalando_gatsby_surge.gif
+[usandogatsby]: usando_gatsby.gif
+[criandoprojeto]: criando_projeto.gif
+[subindoservidor]: subindo_servidor.gif
+[instalandoplugin]: instalando_plugin.gif
+[buildando]: buildando.gif
+[subindopraweb]: subindo_site.gif
 # Aula 01 - Minha primeira PWA
 
 Nesta aula iremos instalar os pacotes necessários para criar uma PWA utilizando o [GatsbyJS](https://www.gatsbyjs.org/) e o [Surge](https://surge.sh).
@@ -39,7 +45,7 @@ Feito isso agora podemos testar se o Gatsby foi instalado. Para isso execute o c
 ```
 gatsby
 ```
-![Gif executando o comando gastby][]
+![Gif executando o comando gastby][usandogatsby]
 
 ### A2: Criar um novo projeto Gatsby vazio
 
@@ -54,7 +60,7 @@ cd %userprofile%/
 gatsby new aula01 https://gihub.com/gatsbyjs/gatsby-starter-hello-world
 ```
 
-![Gif mostrando o comando de criação de projeto por meio de um starter][]
+![Gif mostrando o comando de criação de projeto por meio de um starter][criandoprojeto]
 
 ### A3: Testar a aplicação
 
@@ -69,7 +75,7 @@ cd %userprofile%/aula01
 gatsby develop
 ```
 
-![Gif mostrando o comando para abrir o servidor][]
+![Gif mostrando o comando para abrir o servidor][subindoservidor]
 
 ### A4: Adicionando o plugins PWAs
 
@@ -84,7 +90,7 @@ cd %userprofile%/aula01
 npm install --save gatsby-plugin-offline gatsby-plugin-manifest
 ```
 
-![Gif mostrando o comando para baixar pacote do node e adicionar no arquivo package.json][]
+![Gif mostrando o comando para baixar pacote do node e adicionar no arquivo package.json][instalandoplugin]
 
 Após isso devemos configurar os [plugins](https://www.gatsbyjs.org/docs/plugins) para o Gatsby.
 
@@ -134,7 +140,7 @@ Execute o seguinte comando que irá criar uma pasta ``public`` com o projeto com
 cd %userprofile%/aula01/
 gastby build
 ```
-![Gif mostrando o comando gatsby build, gerando a pasta public][]
+![Gif mostrando o comando gatsby build, gerando a pasta public][buildando]
 
 ### A6: Disponibilizando o aplicativo para a internet
 
@@ -152,10 +158,10 @@ cd %userprofile%/aula01/public
 surge --domain https://seunome-aula01.surge.sh
 ```
 
-![Gif mostrando o comando surge][]
+![Gif mostrando o comando surge][subindopraweb]
 
 Caso você não tenha ainda conta no surge criada o comando irá pedir para você criar uma conta usando ``email`` e ``senha``.
 
 Após a criação da sua conta no surge ele irá pedir para você confirmar algumas informações: a pasta do projeto e o endereço do site.
 
-
+Agora por fim acesse o site https://seunome-aula01.surge.sh e confira sua primeira PWA.
